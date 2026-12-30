@@ -1,0 +1,8 @@
+{
+  "name": "AOP 2027",
+  "description": "ផែនការប្រតិបត្តិប្រចាំឆ្នាំ ២០២៧ — Annual Operational Plan 2027 printable A4 Khmer document with KPI tables, Firebase sync, and AI search & planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
